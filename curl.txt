@@ -9,7 +9,7 @@ curl -X POST http://localhost:8000/predict/single \
     "trestbps": 140,
     "chol": 250,
     "fbs": 0,
-    "restecg": "normal",
+    "restecg": "normal", 
     "thalach": 150,
     "exang": 0,
     "oldpeak": 1.2,
@@ -75,6 +75,7 @@ curl -X POST http://localhost:8000/predict \
     }
   ]'
 	//Test BATCH prediction (/predict)
+
 
 
 
